@@ -1,0 +1,21 @@
+h1{
+    text-shadow:0px 0px 5px yellow, 0px -5px 5px;
+}
+h1:hover{
+    box-shdow:5px 5px 5px black;
+}
+body{
+    background-color: lightskyblue;
+}
+#p1{
+   text-shadow:0px 0px 5px blue;
+}
+#p2{
+    text-shadow:0px 0px 5px red;
+}
+#p3{
+    text-shadow:0px 0px 5px green;
+}
+#p4{
+    text-shadow:0px 0px 5px purple;
+}
